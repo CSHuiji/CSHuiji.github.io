@@ -1,0 +1,134 @@
+/* ==========================================================================
+   PUBLICATION LIST (rendered by _includes/publications.html)
+   ========================================================================== */
+
+.pub-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .pub-list,
+.archive .pub-list {
+  padding-left: 0;
+}
+
+.pub {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  margin: 0;
+  padding: 1em 0;
+  border-bottom: 1px solid $border-color;
+  font-size: $type-size-5;
+  line-height: 1.45;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  @include breakpoint($medium) {
+    flex-direction: row;
+    gap: 1.1em;
+  }
+}
+
+.pub__venue {
+  align-self: flex-start;
+  flex: 0 0 auto;
+  padding: 0.2em 0.6em;
+  border-radius: $border-radius;
+  background: #2f6f8f;
+  color: #fff;
+  font-family: $sans-serif;
+  font-size: 0.72em;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-align: center;
+  white-space: nowrap;
+
+  @include breakpoint($medium) {
+    width: 10.5em;
+    margin-top: 0.15em;
+    white-space: normal;
+  }
+}
+
+.pub__venue--journal  { background: #3d7a5c; }
+.pub__venue--demo     { background: #7d6a9c; }
+.pub__venue--workshop { background: #a8703a; }
+.pub__venue--preprint { background: #7a8288; }
+
+.pub__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.pub__title {
+  font-weight: bold;
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+
+    &:hover {
+      color: $link-color;
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub__authors {
+  margin-top: 0.2em;
+  font-size: 0.9em;
+}
+
+.pub__detail {
+  margin-top: 0.15em;
+  color: $gray;
+  font-size: 0.85em;
+  font-style: italic;
+}
+
+.pub__links {
+  margin-top: 0.45em;
+
+  a {
+    display: inline-block;
+    margin-right: 0.4em;
+    padding: 0.1em 0.6em;
+    border: 1px solid $link-color;
+    border-radius: $border-radius;
+    color: $link-color;
+    font-size: 0.75em;
+    text-decoration: none;
+
+    &:hover {
+      background: $link-color;
+      color: #fff;
+    }
+  }
+}
+
+.news-list {
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    gap: 0.8em;
+    margin-bottom: 0.4em;
+  }
+
+  .news-date {
+    flex: 0 0 4.2em;
+    color: $gray;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .news-text {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}

@@ -9,11 +9,11 @@
 locale                   : "en-US"
 title                    : "Welcome to Hui Ji's website!"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "Hui Ji"
+description              : &description "Hui Ji is a Ph.D. student at the University of Pittsburgh working on AI for healthcare and AIoT."
 url                      : https://CSHuiji.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "CSHuiji/CSHuiji.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Hui Ji"
   avatar           : "JH.jpg"
-  bio              : "Pittsburgh, PA 15213"
-  location         : #"Location"
+  bio              : "Ph.D. Student, University of Pittsburgh"
+  location         : "Pittsburgh, PA 15213"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=v_UablUAAAAJ"
@@ -96,13 +96,13 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "https://github.com/CSHuiji"
+  github           : "CSHuiji"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/hui-ji-38a376216/"
+  linkedin         : "hui-ji-38a376216"
   orcid            : #"http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :

@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% if site.author.googlescholar %}
+<p>An up-to-date list with citation counts is on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
+{% endif %}
+
+{% assign years = site.data.publications | map: "year" | uniq | sort | reverse %}
+{% for year in years %}
+<h2 class="archive__subtitle">{{ year }}</h2>
+{% include publications.html year=year %}
+{% endfor %}

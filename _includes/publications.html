@@ -1,0 +1,22 @@
+{%- comment -%}
+  Renders entries from _data/publications.yml.
+    {% include publications.html %}                 all entries
+    {% include publications.html selected=true %}   only entries with selected: true
+    {% include publications.html year=2026 %}       only entries from one year
+{%- endcomment -%}
+{%- assign pubs = site.data.publications -%}
+{%- if include.selected -%}{%- assign pubs = pubs | where: "selected", true -%}{%- endif -%}
+{%- if include.year -%}{%- assign pubs = pubs | where: "year", include.year -%}{%- endif -%}
+<ul class="pub-list">
+{%- for pub in pubs -%}
+<li class="pub">
+<span class="pub__venue pub__venue--{{ pub.type | default: 'preprint' }}">{{ pub.venue }}</span>
+<div class="pub__body">
+<div class="pub__title">{% if pub.links and pub.links.first.url %}<a href="{{ pub.links.first.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
+<div class="pub__authors">{% for a in pub.authors %}{% if a == site.author.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+{%- if pub.detail -%}<div class="pub__detail">{{ pub.detail }}</div>{%- endif -%}
+{%- if pub.links -%}<div class="pub__links">{% for l in pub.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</div>{%- endif -%}
+</div>
+</li>
+{%- endfor -%}
+</ul>

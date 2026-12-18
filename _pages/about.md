@@ -8,18 +8,28 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a Ph.D. student in the [Information Science Department at the University of Pittsburgh](https://www.sci.pitt.edu/). I am fourtunate to have Prof. [Pengfei Zhou](https://zhoupf.github.io/) to be my academia advisor. Previously, I received my bachelor's degree in Electronic Information Engineering from Huazhong University of Science and Technology.
+I am currently a Ph.D. student in the [Information Science Department at the University of Pittsburgh](https://www.sci.pitt.edu/). I am fortunate to be advised by Prof. [Pengfei Zhou](https://zhoupf.github.io/). Previously, I received my bachelor's degree in Electronic Information Engineering from Huazhong University of Science and Technology.
 
-My research focuses on AI/ML in healthcare. My overarching research goal is to develop generalizable machine learning methodologies that bolster the trustworthiness and equity of AI/ML implementations in the real world. Current research areas include **AI Healthcare**, **Artificial Intelligence of Things (AIoT)** and **Large Language Model Deploy**.
+My research focuses on AI/ML in healthcare. I build generative models and mobile sensing systems that turn everyday wearable signals into clinically meaningful measurements, such as continuous cuffless blood pressure monitoring and 12-lead ECG generation from PPG. My overarching research goal is to develop generalizable machine learning methodologies that bolster the trustworthiness and equity of AI/ML implementations in the real world. Current research areas include **AI Healthcare**, **Artificial Intelligence of Things (AIoT)** and **Efficient Multimodal and Large Language Model Deployment**.
 
 
 News
 ------
-2024/09: Paper accepted by SenSys'24!
+<ul class="news-list">
+  <li><span class="news-date">2026</span> <span class="news-text"><em>ViPoser</em> and our demo on multi-device cuffless blood pressure monitoring appear at MobiCom'26.</span></li>
+  <li><span class="news-date">2026</span> <span class="news-text"><em>P2Es</em> accepted by CHASE'26 and published in Smart Health.</span></li>
+  <li><span class="news-date">2026</span> <span class="news-text">Our survey on efficient multimodal learning accepted by TMLR.</span></li>
+  <li><span class="news-date">2024/09</span> <span class="news-text">Paper accepted by SenSys'24!</span></li>
+  <li><span class="news-date">2024/09</span> <span class="news-text">Award for Outstanding Analysis in the School of Computing and Information, University of Pittsburgh.</span></li>
+  <li><span class="news-date">2023/08</span> <span class="news-text">Start my Ph.D. journey! 👊</span></li>
+</ul>
 
-2024/09: Award for Outstanding Analysis in the School of Computing and Information, University of Pittsburgh.
 
-2023/08: Start my Ph.D. journey! 👊
+Selected Publications
+------
+{% include publications.html selected=true %}
+
+See the [full list of publications]({{ site.baseurl }}/publications/) or my [Google Scholar profile]({{ site.author.googlescholar }}).
 
 
 Professional Service
@@ -35,4 +45,3 @@ Professional Service
 Acknowledgement
 ------
 This website was built with [jekyll](https://jekyllrb.com/) based on a template by [Staeiou](https://github.com/academicpages/academicpages.github.io/blob/master/_pages/about.md).
-
