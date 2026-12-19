@@ -34,14 +34,27 @@ See the [full list of publications]({{ site.baseurl }}/publications/) or my [Goo
 
 Professional Service
 ------
-**Conference Reviewer**
+**Conference Reviewer / Program Committee**
 
-- AISTATS 2025
-- ICASSP 2025
+- NeurIPS 2024, 2025, 2026
+- ICML 2025
 - ICLR 2025
-- NeurIPS 2024 Workshop on Foundation Models for Science 2024
-- NeurIPS 2024
-  
+- CVPR 2025
+- AISTATS 2025
+- ECML PKDD 2025, 2026
+- BMVC 2026
+- ICASSP 2025, 2026, 2027
+
+**Journal Reviewer**
+
+- ACM Transactions on Sensor Networks (TOSN)
+- ACM Transactions on Internet of Things (TIOT)
+- IEEE Transactions on Consumer Electronics
+- Information Fusion
+- Neurocomputing
+- Expert Systems with Applications
+
+
 Acknowledgement
 ------
 This website was built with [jekyll](https://jekyllrb.com/) based on a template by [Staeiou](https://github.com/academicpages/academicpages.github.io/blob/master/_pages/about.md).
