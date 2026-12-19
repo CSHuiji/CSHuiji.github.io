@@ -33,14 +33,6 @@ Selected Publications
 See the [full list of publications]({{ site.baseurl }}/publications/) or my [Google Scholar profile]({{ site.author.googlescholar }}).
 
 
-Experience
-------
-{% include cv-entries.html entries=site.data.cv.experience %}
-
-Education
-------
-{% include cv-entries.html entries=site.data.cv.education %}
-
 Professional Service
 ------
 **Conference Reviewer / Program Committee**
