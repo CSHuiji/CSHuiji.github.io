@@ -19,8 +19,12 @@ News
   <li><span class="news-date">2026</span> <span class="news-text"><em>ViPoser</em> and our demo on multi-device cuffless blood pressure monitoring appear at MobiCom'26.</span></li>
   <li><span class="news-date">2026</span> <span class="news-text"><em>P2Es</em> accepted by CHASE'26 and published in Smart Health.</span></li>
   <li><span class="news-date">2026</span> <span class="news-text">Our survey on efficient multimodal learning accepted by TMLR.</span></li>
+  <li><span class="news-date">2025</span> <span class="news-text">The Catherine Ofiesh &amp; Gerald Orner Award ($5,000).</span></li>
+  <li><span class="news-date">2025</span> <span class="news-text">Finalist for the 2025 NCWIT AiC Collegiate Award.</span></li>
+  <li><span class="news-date">2024</span> <span class="news-text">Student travel grants for SenSys, CVPR and CPS-IoT 2024 (NSF).</span></li>
   <li><span class="news-date">2024/09</span> <span class="news-text">Paper accepted by SenSys'24!</span></li>
-  <li><span class="news-date">2024/09</span> <span class="news-text">Award for Outstanding Analysis in the School of Computing and Information, University of Pittsburgh.</span></li>
+  <li><span class="news-date">2024/09</span> <span class="news-text">Award for Outstanding Analysis at the SCI Doctoral Guild Poster Session, University of Pittsburgh.</span></li>
+  <li><span class="news-date">2024</span> <span class="news-text">DAC Young Fellow.</span></li>
   <li><span class="news-date">2023/08</span> <span class="news-text">Start my Ph.D. journey! 👊</span></li>
   <li><span class="news-date">2020/06</span> <span class="news-text">Outstanding Graduate of Huazhong University of Science and Technology.</span></li>
 </ul>
