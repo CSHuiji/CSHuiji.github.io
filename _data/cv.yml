@@ -1,6 +1,6 @@
-# Education, experience and projects. Rendered by _includes/cv-entries.html on
-# the home page and on /cv/. Each entry: title, date, and optionally role,
-# location, note (one line of text) and points (a bullet list, shown on /cv/).
+# Education and experience shown on the home page, rendered by
+# _includes/cv-entries.html. Each entry: title, date, and optionally role,
+# location and note (one line of text).
 
 education:
   - title: "University of Pittsburgh"
@@ -26,29 +26,3 @@ experience:
     role: "Research Assistant"
     date: "Aug 2021 – Feb 2022"
     location: "Hong Kong"
-
-projects:
-  - title: "Multimodal Foundation Model for Cardiac Disease Prediction"
-    date: "Jul 2025 – Present"
-    note: "Building multimodal foundation models for early prediction and continuous monitoring of myocardial infarction."
-  - title: "12-Lead ECG Generation from Wearable PPG"
-    role: "IEEE/ACM CHASE 2026"
-    date: "Aug 2024 – June 2025"
-    note: "Generating 12-lead ECG from wearable PPG for cardiovascular health."
-    points:
-      - "Proposed P2Es, a demographic-aware diffusion framework that generates 12-lead ECG directly from wearable PPG, integrating frequency–temporal dual-domain diffusion and contrastive demographic affinity learning."
-      - "P2Es achieved a 16.3% MSE reduction and a 26.4% DTW improvement."
-  - title: "Continuous Blood Pressure Monitoring"
-    role: "ACM SenSys 2024"
-    date: "Aug 2023 – Jul 2024"
-    note: "Reaching ECG-level blood pressure monitoring performance using only PPG."
-    points:
-      - "Developed PPGG, the first PPG-conditioned generative diffusion framework that reconstructs ECG from PPG, reducing blood pressure estimation MAE by 36.5% (SBP) and 28.1% (DBP)."
-      - "Designed entropy-reducing guidance mechanisms (QRS Adaptive Search, Scale & Frequency Alignment) to improve ECG signal fidelity for continuous blood pressure monitoring."
-  - title: "Medical Video Segmentation"
-    date: "Mar 2022 – Mar 2023"
-    note: "Deep learning models for more accurate medical video object segmentation."
-    points:
-      - "Preprocessed Cryo-ET and live-cell microscopy datasets from CMU's imaging pipeline to assess model generalization across spatial resolutions and noise levels."
-      - "Designed a MaskTrack-based segmentation framework with a two-stage training pipeline for pixel-level precision on dynamic biological targets."
-      - "Introduced temporal attention and consistency constraints, improving segmentation IoU by 14% and reducing false boundaries in high-motion sequences."

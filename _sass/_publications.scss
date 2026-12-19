@@ -134,7 +134,7 @@
 }
 
 /* ==========================================================================
-   CV ENTRIES (rendered by _includes/cv-entries.html)
+   EXPERIENCE / EDUCATION ENTRIES (rendered by _includes/cv-entries.html)
    ========================================================================== */
 
 .cv-list {
@@ -197,14 +197,4 @@
 .cv-item__note {
   margin-top: 0.3em;
   font-size: 0.9em;
-}
-
-.page__content .cv-item__points {
-  margin: 0.3em 0 0;
-  padding-left: 1.2em;
-
-  li {
-    margin-bottom: 0.15em;
-    font-size: 0.9em;
-  }
 }

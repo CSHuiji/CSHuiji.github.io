@@ -22,6 +22,7 @@ News
   <li><span class="news-date">2024/09</span> <span class="news-text">Paper accepted by SenSys'24!</span></li>
   <li><span class="news-date">2024/09</span> <span class="news-text">Award for Outstanding Analysis in the School of Computing and Information, University of Pittsburgh.</span></li>
   <li><span class="news-date">2023/08</span> <span class="news-text">Start my Ph.D. journey! 👊</span></li>
+  <li><span class="news-date">2020/06</span> <span class="news-text">Outstanding Graduate of Huazhong University of Science and Technology.</span></li>
 </ul>
 
 
