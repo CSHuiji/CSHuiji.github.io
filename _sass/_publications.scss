@@ -39,7 +39,6 @@
   align-self: flex-start;
   width: 100%;
   max-width: 20em;
-  aspect-ratio: 3 / 2;
   padding: 0.3em;
   border: 1px solid $border-color;
   border-radius: $border-radius;
@@ -49,8 +48,9 @@
   img {
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: contain;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
     transition: transform 0.2s ease;
   }
 

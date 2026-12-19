@@ -9,7 +9,8 @@
 #   year     – used for grouping on /publications/
 #   type     – conference | journal | demo | workshop | preprint (tag colour)
 #   links    – buttons shown under the entry; the first one is also the title link
-#   image    – thumbnail shown before the entry: a file in images/pubs/ (png, jpg or gif)
+#   image    – thumbnail shown before the entry: a file in images/pubs/ (png, jpg or gif).
+#              Use a 16:9 image (the others are 720x405) so that all thumbnails have the same size.
 #   selected – true to show the paper on the home page
 
 - title: "ViPoser: Sparse-IMU Based Human Pose Estimation with Distilled Vision Foundation Priors"
@@ -25,7 +26,7 @@
       url: "https://doi.org/10.1145/3795866.3844462"
 
 - title: "Demo: Multi-Device Cuffless Blood Pressure Monitoring via PPG-to-ECG Generation"
-  image: "bp-demo-mobicom26.jpg"
+  image: "bp-demo-mobicom26.gif"
   authors: ["Hui Ji", "Pengfei Zhou"]
   venue: "MobiCom 2026 Demo"
   detail: "The 32nd Annual International Conference on Mobile Computing and Networking (ACM MobiCom '26), pp. 1768–1770"
