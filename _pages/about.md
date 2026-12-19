@@ -10,7 +10,7 @@ redirect_from:
 
 I am currently a Ph.D. student in the [Information Science Department at the University of Pittsburgh](https://www.sci.pitt.edu/). I am fortunate to be advised by Prof. [Pengfei Zhou](https://zhoupf.github.io/). Previously, I received my bachelor's degree in Electronic Information Engineering from Huazhong University of Science and Technology.
 
-My research focuses on AI/ML in healthcare. I build generative models and mobile sensing systems that turn everyday wearable signals into clinically meaningful measurements, such as continuous cuffless blood pressure monitoring and 12-lead ECG generation from PPG. My overarching research goal is to develop generalizable machine learning methodologies that bolster the trustworthiness and equity of AI/ML implementations in the real world. Current research areas include **AI Healthcare**, **Artificial Intelligence of Things (AIoT)** and **Efficient Multimodal and Large Language Model Deployment**.
+My research focuses on AI/ML in healthcare. I build generative models and mobile sensing systems that turn everyday wearable signals into clinically meaningful measurements, such as continuous cuffless blood pressure monitoring and 12-lead ECG generation from PPG. My overarching research goal is to develop generalizable machine learning methodologies that bolster the trustworthiness and equity of AI/ML implementations in the real world. Current research areas include **AI for Healthcare**, **Multimodal Foundation Models** and **Generative Models (Diffusion Models / LLMs)**, with applications to precision and personalized medicine and wearable AIoT health systems.
 
 
 News
@@ -32,6 +32,14 @@ Selected Publications
 See the [full list of publications]({{ site.baseurl }}/publications/) or my [Google Scholar profile]({{ site.author.googlescholar }}).
 
 
+Experience
+------
+{% include cv-entries.html entries=site.data.cv.experience %}
+
+Education
+------
+{% include cv-entries.html entries=site.data.cv.education %}
+
 Professional Service
 ------
 **Conference Reviewer / Program Committee**
@@ -44,6 +52,7 @@ Professional Service
 - ECML PKDD 2025, 2026
 - BMVC 2026
 - ICASSP 2025, 2026, 2027
+- CPAL 2025, 2027
 
 **Journal Reviewer**
 

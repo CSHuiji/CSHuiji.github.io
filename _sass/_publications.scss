@@ -132,3 +132,79 @@
     min-width: 0;
   }
 }
+
+/* ==========================================================================
+   CV ENTRIES (rendered by _includes/cv-entries.html)
+   ========================================================================== */
+
+.cv-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .cv-list {
+  padding-left: 0;
+}
+
+.cv-item {
+  margin: 0;
+  padding: 0.7em 0;
+  border-bottom: 1px solid $border-color;
+  line-height: 1.45;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.cv-item__row {
+  display: flex;
+  flex-direction: column;
+
+  > :first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  @include breakpoint($medium) {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1.2em;
+  }
+}
+
+.cv-item__title {
+  font-weight: bold;
+}
+
+.cv-item__row--sub {
+  font-size: 0.9em;
+}
+
+.cv-item__date {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  color: $gray;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.cv-item__row--sub .cv-item__date {
+  font-size: 1em;
+}
+
+.cv-item__note {
+  margin-top: 0.3em;
+  font-size: 0.9em;
+}
+
+.page__content .cv-item__points {
+  margin: 0.3em 0 0;
+  padding-left: 1.2em;
+
+  li {
+    margin-bottom: 0.15em;
+    font-size: 0.9em;
+  }
+}

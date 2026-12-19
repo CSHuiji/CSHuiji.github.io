@@ -1,0 +1,15 @@
+{%- comment -%}
+  Renders a list from _data/cv.yml.
+    {% include cv-entries.html entries=site.data.cv.experience %}
+    {% include cv-entries.html entries=site.data.cv.projects points=true %}   also show bullet points
+{%- endcomment -%}
+<ul class="cv-list">
+{%- for e in include.entries -%}
+<li class="cv-item">
+<div class="cv-item__row"><span class="cv-item__title">{{ e.title }}</span><span class="cv-item__date">{{ e.date }}</span></div>
+{%- if e.role or e.location -%}<div class="cv-item__row cv-item__row--sub"><span>{{ e.role }}</span><span class="cv-item__date">{{ e.location }}</span></div>{%- endif -%}
+{%- if e.note -%}<div class="cv-item__note">{{ e.note }}</div>{%- endif -%}
+{%- if include.points and e.points -%}<ul class="cv-item__points">{% for p in e.points %}<li>{{ p }}</li>{% endfor %}</ul>{%- endif -%}
+</li>
+{%- endfor -%}
+</ul>
