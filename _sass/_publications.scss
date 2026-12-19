@@ -33,10 +33,41 @@
   }
 }
 
-.pub__venue {
-  align-self: flex-start;
+.pub__thumb {
+  display: block;
   flex: 0 0 auto;
-  padding: 0.2em 0.6em;
+  align-self: flex-start;
+  width: 100%;
+  max-width: 20em;
+  aspect-ratio: 3 / 2;
+  padding: 0.3em;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background: #fff;
+  overflow: hidden;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.04);
+  }
+
+  @include breakpoint($medium) {
+    width: 12.5em;
+    margin-top: 0.15em;
+  }
+}
+
+.pub__venue {
+  display: inline-block;
+  margin-bottom: 0.35em;
+  padding: 0.15em 0.6em;
   border-radius: $border-radius;
   background: #2f6f8f;
   color: #fff;
@@ -45,14 +76,7 @@
   font-weight: bold;
   letter-spacing: 0.02em;
   line-height: 1.5;
-  text-align: center;
   white-space: nowrap;
-
-  @include breakpoint($medium) {
-    width: 10.5em;
-    margin-top: 0.15em;
-    white-space: normal;
-  }
 }
 
 .pub__venue--journal  { background: #3d7a5c; }

@@ -10,8 +10,12 @@
 <ul class="pub-list">
 {%- for pub in pubs -%}
 <li class="pub">
-<span class="pub__venue pub__venue--{{ pub.type | default: 'preprint' }}">{{ pub.venue }}</span>
+{%- if pub.image -%}
+{%- assign thumb = '/images/pubs/' | append: pub.image | relative_url -%}
+<a class="pub__thumb" href="{{ thumb }}" title="View figure"><img src="{{ thumb }}" alt="Figure from {{ pub.title | escape }}" loading="lazy"></a>
+{%- endif -%}
 <div class="pub__body">
+<span class="pub__venue pub__venue--{{ pub.type | default: 'preprint' }}">{{ pub.venue }}</span>
 <div class="pub__title">{% if pub.links and pub.links.first.url %}<a href="{{ pub.links.first.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
 <div class="pub__authors">{% for a in pub.authors %}{% if a == site.author.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
 {%- if pub.detail -%}<div class="pub__detail">{{ pub.detail }}</div>{%- endif -%}

@@ -9,9 +9,11 @@
 #   year     – used for grouping on /publications/
 #   type     – conference | journal | demo | workshop | preprint (tag colour)
 #   links    – buttons shown under the entry; the first one is also the title link
+#   image    – thumbnail shown before the entry: a file in images/pubs/ (png, jpg or gif)
 #   selected – true to show the paper on the home page
 
 - title: "ViPoser: Sparse-IMU Based Human Pose Estimation with Distilled Vision Foundation Priors"
+  image: "viposer.png"
   authors: ["Hanyu Zeng", "Hui Ji", "Pengfei Zhou"]
   venue: "MobiCom 2026"
   detail: "The 32nd Annual International Conference on Mobile Computing and Networking (ACM MobiCom '26), pp. 902–916"
@@ -23,6 +25,7 @@
       url: "https://doi.org/10.1145/3795866.3844462"
 
 - title: "Demo: Multi-Device Cuffless Blood Pressure Monitoring via PPG-to-ECG Generation"
+  image: "bp-demo-mobicom26.jpg"
   authors: ["Hui Ji", "Pengfei Zhou"]
   venue: "MobiCom 2026 Demo"
   detail: "The 32nd Annual International Conference on Mobile Computing and Networking (ACM MobiCom '26), pp. 1768–1770"
@@ -33,6 +36,7 @@
       url: "https://doi.org/10.1145/3795866.3848422"
 
 - title: "P2Es: Physiology-Conditioned Diffusion for 12-Lead ECG Generation from PPG"
+  image: "p2es.png"
   authors: ["Hui Ji", "Wei Gao", "Pengfei Zhou"]
   venue: "CHASE 2026"
   detail: "Smart Health, article 100684 (CHASE '26)"
@@ -44,6 +48,7 @@
       url: "https://doi.org/10.1016/j.smhl.2026.100684"
 
 - title: "From Models to Systems: A Comprehensive Survey of Efficient Multimodal Learning"
+  image: "eml-survey.png"
   authors: ["Pan Wang", "Siwei Song", "Hui Ji", "Siqi Cao", "Heng Yu", "Zhijian Liu", "Huanrui Yang", "Yingyan (Celine) Lin", "Beidi Chen", "Mohit Bansal", "Xiaoming Liu", "Pengfei Zhou", "Ming-Hsuan Yang", "Tianlong Chen", "Jingtong Hu"]
   venue: "TMLR 2026"
   detail: "Transactions on Machine Learning Research (TMLR)"
@@ -57,6 +62,7 @@
       url: "https://arxiv.org/abs/2609.19445"
 
 - title: "DepthMSA: Combinatorial Training and Budget-Aware Depth Allocation for Multimodal Sentiment Analysis"
+  image: "depthmsa.png"
   authors: ["Pan Wang", "Jie Peng", "Zhimin Li", "Jingxian Chen", "Hui Ji", "Huanrui Yang", "Pengfei Zhou", "Tianlong Chen", "Jingtong Hu"]
   venue: "arXiv 2026"
   detail: "arXiv preprint arXiv:2611.27198"
@@ -67,6 +73,7 @@
       url: "https://arxiv.org/abs/2611.27198"
 
 - title: "HERO: Hierarchical Evidential Reasoning Optimization for Radiology Report Generation via Reason-then-Summarize"
+  image: "hero.png"
   authors: ["Kun Zhao", "Guodong Liu", "Hui Ji", "Siyuan Dai", "Pan Wang", "Jifeng Song", "Heng Huang", "Chenghua Lin", "Liang Zhan", "Haoteng Tang"]
   venue: "arXiv 2026"
   detail: "arXiv preprint arXiv:2601.03321"
@@ -77,6 +84,7 @@
       url: "https://arxiv.org/abs/2601.03321"
 
 - title: "FigEx2: Visual-Conditioned Panel Detection and Captioning for Scientific Compound Figures"
+  image: "figex2.png"
   authors: ["Jifeng Song", "Arun Das", "Pan Wang", "Hui Ji", "Kun Zhao", "Yufei Huang"]
   venue: "arXiv 2026"
   detail: "arXiv preprint arXiv:2601.08026"
@@ -87,6 +95,7 @@
       url: "https://arxiv.org/abs/2601.08026"
 
 - title: "Translation from Wearable PPG to 12-Lead ECG"
+  image: "ppg2ecg.png"
   authors: ["Hui Ji", "Wei Gao", "Pengfei Zhou"]
   venue: "arXiv 2025"
   detail: "arXiv preprint arXiv:2509.25480"
@@ -97,6 +106,7 @@
       url: "https://arxiv.org/abs/2509.25480"
 
 - title: "Advancing PPG-Based Continuous Blood Pressure Monitoring from a Generative Perspective"
+  image: "bp-sensys24.png"
   authors: ["Hui Ji", "Pengfei Zhou"]
   venue: "SenSys 2024"
   detail: "The 22nd ACM Conference on Embedded Networked Sensor Systems (ACM SenSys '24), pp. 661–674"
@@ -108,6 +118,7 @@
       url: "https://doi.org/10.1145/3666025.3699365"
 
 - title: "Demo Abstract: Advancing PPG-Based Continuous Blood Pressure Monitoring from a Generative Perspective"
+  image: "bp-demo-sensys24.png"
   authors: ["Hui Ji", "Pengfei Zhou"]
   venue: "SenSys 2024 Demo"
   detail: "The 22nd ACM Conference on Embedded Networked Sensor Systems (ACM SenSys '24), pp. 879–881"
@@ -118,6 +129,7 @@
       url: "https://doi.org/10.1145/3666025.3699417"
 
 - title: "RAG-RLRC-LaySum at BioLaySumm: Integrating Retrieval-Augmented Generation and Readability Control for Layman Summarization of Biomedical Texts"
+  image: "laysum.png"
   authors: ["Yuelyu Ji", "Zhuochun Li", "Rui Meng", "Sonish Sivarajkumar", "Yanshan Wang", "Zeshui Yu", "Hui Ji", "Yushui Han", "Hanyu Zeng", "Daqing He"]
   venue: "BioNLP @ ACL 2024"
   detail: "Proceedings of the 23rd Workshop on Biomedical Natural Language Processing, pp. 810–817"
@@ -130,6 +142,7 @@
       url: "https://arxiv.org/abs/2405.13179"
 
 - title: "DIETS: Diabetic Insulin Management System in Everyday Life"
+  image: "diets.png"
   authors: ["Hanyu Zeng", "Hui Ji", "Pengfei Zhou"]
   venue: "arXiv 2024"
   detail: "arXiv preprint arXiv:2411.12812"
